@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:04:38.351299+00:00",
+ "generated_at": "2026-12-19T00:46:23.465276+00:00",
  "settings": {
   "privacy": "private",
   "max_per_day": 5,
@@ -10,10 +10,6 @@
  "counts": {},
  "today_uploads": 0,
  "uploads_by_day": [
-  {
-   "date": "2026-12-05",
-   "n": 0
-  },
   {
    "date": "2026-12-06",
    "n": 0
@@ -64,6 +60,10 @@
   },
   {
    "date": "2026-12-18",
+   "n": 0
+  },
+  {
+   "date": "2026-12-19",
    "n": 0
   }
  ],
@@ -282,6 +282,13 @@
   },
   {
    "date": "2026-12-18",
+   "views": 0,
+   "likes": 0,
+   "subscribers": 0,
+   "videos": 0
+  },
+  {
+   "date": "2026-12-19",
    "views": 0,
    "likes": 0,
    "subscribers": 0,
